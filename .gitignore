@@ -1,2 +1,36 @@
+# Compiled object files and libraries
+*.o
+*.obj
+*.so
+*.dll
+*.dylib
+*.a
+*.lib
+
+# Executables
 *.exe
+*.out
+a.out
+*.app
+
+# Debug and symbols
+*.dSYM/
+*.pdb
+*.ilk
+
+# Build directories
+build/
+bin/
+dist/
+out/
+
+# IDE and Editor directories
 .vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+
+# Temporary files
+*.tmp
+*.log
